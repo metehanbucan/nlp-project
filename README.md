@@ -32,5 +32,3 @@ pip install numpy matplotlib jupyter
 # Launch Jupyter Notebook
 jupyter notebook imdb_sentiment_analysis.ipynb
 ```
-
-> **Note:** Make sure `DATA_PATH` in the first cell matches the filename `IMDB Dataset.csv`.

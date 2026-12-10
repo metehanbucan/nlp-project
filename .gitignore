@@ -1,9 +1,19 @@
 # Python & Jupyter
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
 .ipynb_checkpoints/
+.env
+env/
 venv/
 .venv/
+
+# Logs
+*.log
 
 # IDE & OS
 .vscode/
